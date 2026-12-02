@@ -206,76 +206,66 @@ REALMS = {
         "icon": "",
         "description": "Master limits and continuity.",
         "questions": [
-
             {
-
-                "question": r"\lim_{x \to 2}(3x+4)",
-                "choices": ["6", "8", "10", "12"],
-                "answer": "10",
-                "hint": "Substitute x = 2."
+                'question': '\\lim_{x \\to 2}(3x^2+1)',
+                'choices': ['10', '12', '13', '15'],
+                'answer': '13',
+                'hint': 'Substitute x = 2, square it, multiply by 3, then add 1.',
             },
             {
-
-                "question": r"\lim_{x \to 3}(x^2+1)",
-                "choices": ["6", "9", "10", "12"],
-                "answer": "10",
-                "hint": "Find 3 squared, then add 1."
-
+                'question': '\\lim_{x \\to 3}(2x^2-x+4)',
+                'choices': ['19', '21', '22', '23'],
+                'answer': '19',
+                'hint': 'Substitute x = 3 into every term.',
             },
             {
-
-                "question": r"\lim_{x \to 1}\frac{x^2-1}{x-1}",
-                "choices": ["0", "1", "2", "3"],
-                "answer": "2",
-                "hint": "Factor x squared minus 1."
-
+                'question': '\\lim_{x \\to 1}\\frac{x^2-1}{x-1}',
+                'choices': ['1', '2', '3', '4'],
+                'answer': '2',
+                'hint': 'Factor the numerator using difference of two squares.',
             },
             {
-
-                "question": r"\lim_{x \to 4}\frac{x^2-16}{x-4}",
-                "choices": ["4", "6", "8", "16"],
-                "answer": r"8",
-                "hint": "Factor the difference of two squares."
+                'question': '\\lim_{x \\to 2}\\frac{x^2-4}{x-2}',
+                'choices': ['2', '3', '4', '5'],
+                'answer': '4',
+                'hint': 'Factor the numerator, then cancel the common factor.',
             },
             {
-                "question": r"\lim_{x \to 1}(2x+5)",
-                "choices": ["5", "6", "7", "8"],
-                "answer": "7",
-                "hint": "Substitute x = 1."
+                'question': '\\lim_{x \\to 0}(5x^2+3x+7)',
+                'choices': ['5', '6', '7', '8'],
+                'answer': '7',
+                'hint': 'Substitute zero for x.',
             },
             {
-                "question": r"\lim_{x \to 4}(x+6)",
-                "choices": ["8", "9", "10", "11"],
-                "answer": "10",
-                "hint": "Replace x with 4."
+                'question': '\\lim_{x \\to 4}(2x+5)',
+                'choices': ['11', '12', '13', '14'],
+                'answer': '13',
+                'hint': 'Replace x with 4.',
             },
             {
-                "question": r"\lim_{x \to 1}(2x+5)",
-                "choices": ["5", "6", "7", "8"],
-                "answer": "7",
-                "hint": "Substitute x = 1."
+                'question': '\\lim_{x \\to 3}\\frac{x^2-9}{x-3}',
+                'choices': ['3', '5', '6', '9'],
+                'answer': '6',
+                'hint': 'Factor using difference of two squares.',
             },
             {
-                "question": r"\lim_{x \to 4}(x+6)",
-                "choices": ["8", "9", "10", "11"],
-                "answer": "10",
-                "hint": "Replace x with 4."
+                'question': '\\lim_{x \\to 2}(x^3-2x+1)',
+                'choices': ['3', '4', '5', '6'],
+                'answer': '5',
+                'hint': 'Substitute 2 into the polynomial.',
             },
             {
-                "question": r"\lim_{x \to 2}(x^2+3x)",
-                "choices": ["8", "9", "10", "12"],
-                "answer": "10",
-                "hint": "Substitute 2 for x."
+                'question': '\\lim_{x \\to 1}\\frac{x^2+3x-4}{x-1}',
+                'choices': ['3', '4', '5', '6'],
+                'answer': '5',
+                'hint': 'Factor the numerator and cancel the common factor.',
             },
             {
-                "question": r"\lim_{x \to 1}(x^2+2x+3)",
-                "choices": ["5", "6", "7", "8"],
-                "answer": "6",
-                "hint": "Substitute x = 1 and simplify."
-           
-            }    
-                
-            
+                'question': '\\lim_{x \\to 2}\\frac{x^2+x-6}{x-2}',
+                'choices': ['3', '4', '5', '6'],
+                'answer': '5',
+                'hint': 'Factor the numerator into two binomials.',
+            },
         ]
 
 
@@ -289,78 +279,65 @@ REALMS = {
         "description": "Defeat enemies using differentiation.",
 
         "questions": [
-
             {
-
-                "question": r"\frac{d}{dx}(x^3)",
-                "choices": ["3x^2", "x^2", "3x", "x^3"],
-                "answer": r"3x^2",
-                "hint": "Use the power rule."
-
+                'question': '\\frac{d}{dx}(5x^3+2x)',
+                'choices': ['15x^2+2', '5x^2+2', '15x^3+2', '10x^2+2'],
+                'answer': '15x^2+2',
+                'hint': 'Multiply the exponent by the coefficient, then reduce the exponent by 1.',
             },
             {
-
-                "question": r"\frac{d}{dx}(5x^2+3x)",
-                "choices": ["5x+3", "10x+3", "10x", "5x^2+3"],
-                "answer": r"10x+3",
-                "hint": "Differentiate each term."
-
+                'question': '\\frac{d}{dx}(4x^2-7x+5)',
+                'choices': ['8x+7', '8x-7', '4x-7', '8x-5'],
+                'answer': '8x-7',
+                'hint': 'Differentiate each term separately.',
             },
             {
-
-                "question": r"\frac{d}{dx}\left[4(x^2-1)^2\right]",
-                "choices": ["16x(x^2-1)", "8x(x^2-1)", "16x^2-8", "8x^3"],
-                "answer": r"16x(x^2-1)",
-                "hint": "Apply the chain rule."
-
+                'question': '\\frac{d}{dx}(6x^4)',
+                'choices': ['24x^3', '18x^3', '24x^4', '6x^3'],
+                'answer': '24x^3',
+                'hint': 'Multiply 6 by 4, then subtract 1 from the exponent.',
             },
             {
-
-                "question": r"\frac{d}{dx}\left[\frac{1}{x}(x^2-3x)^2\right]",
-                "choices": ["3x^2-12x+9", "2x-6", "x^2-6x+9", "3x^2-6x"],
-                "answer": r"3x^2-12x+9",
-                "hint": "Simplify first, then differentiate."
-
+                'question': '\\frac{d}{dx}(3x^5-2x^3)',
+                'choices': ['15x^4-6x^2', '15x^5-6x^3', '12x^4-6x^2', '15x^4-2x^2'],
+                'answer': '15x^4-6x^2',
+                'hint': 'Apply the power rule to both terms.',
             },
             {
-                "question": r"\frac{d}{dx}(x^5)",
-                "choices": ["5x^4", "4x^5", "x^4", "5x"],
-                "answer": r"5x^4",
-                "hint": "Use the power rule."
+                'question': '\\frac{d}{dx}(7x^2+9)',
+                'choices': ['7x', '14x+9', '14x', '14x^2'],
+                'answer': '14x',
+                'hint': 'The derivative of a constant is zero.',
             },
             {
-                "question": r"\frac{d}{dx}(x^6)",
-                "choices":["6x^5", "5x^6", "x^5", "6x"],
-                "answer": r"6x^5",
-                "hint": "Multiply by the exponent, then subtract one from the exponent."
-
+                'question': '\\frac{d}{dx}(2x^3+5x^2-4x)',
+                'choices': ['6x^2+10x-4', '6x^2+5x-4', '4x^2+10x-4', '6x^3+10x^2-4'],
+                'answer': '6x^2+10x-4',
+                'hint': 'Differentiate all three terms using the power rule.',
             },
             {
-                "question": r"\frac{d}{dx}(x^7)",
-                "choices":["7x^6", "6x^7", "x^6", "7x"],
-                "answer": r"7x^6",
-                "hint": "Use the power rule."
+                'question': '\\frac{d}{dx}((x+2)(x+3))',
+                'choices': ['2x+6', '2x+5', 'x+5', '2x+3'],
+                'answer': '2x+5',
+                'hint': 'Expand the expression first, then differentiate.',
             },
             {
-                "question": r"\frac{d}{dx}(x^8)",
-                "choices":["8x^7", "7x^8","x^7", "8x"],
-                "answer": r"8x^7",
-                "hint": "Bring the exponent down and reduce its value by one."
-
+                'question': '\\frac{d}{dx}\\left(\\frac{x^2+1}{x}\\right)',
+                'choices': ['1+\\frac{1}{x^2}', '2x+1', '1-\\frac{1}{x^2}', '2x-1'],
+                'answer': '1-\\frac{1}{x^2}',
+                'hint': 'Simplify by dividing each term by x before differentiating.',
             },
             {
-                "question": r"\frac{d}{dx}(x^9)",
-                "choices":["9x^8", "8x^9","x^8", "9x"],
-                "answer": r"9x^8",
-                "hint": "Use the power rule."
-
+                'question': '\\frac{d}{dx}((2x+1)^3)',
+                'choices': ['3(2x+1)^2', '6(2x+1)^2', '2(2x+1)^2', '6(2x+1)^3'],
+                'answer': '6(2x+1)^2',
+                'hint': 'Use the chain rule. Multiply by the derivative of the inside function.',
             },
             {
-                "question": r"\frac{d}{dx}(x^{10})",
-                "choices":["10x^9", "9x^{10}","x^9", "10x"],
-                "answer": r"10x^9",
-                "hint": "Multiply by the exponent and subtract one."
-
+                'question': '\\frac{d}{dx}(x^4-3x^2+2x-8)',
+                'choices': ['4x^3-6x+2', '4x^3-3x+2', '4x^4-6x^2+2', '3x^3-6x+2'],
+                'answer': '4x^3-6x+2',
+                'hint': 'Apply the power rule to every variable term. The constant becomes zero.',
             },
         ]
     },
@@ -371,90 +348,65 @@ REALMS = {
         "description": "Master trigonometric, exponential and logarithmic derivatives.",
         "questions": [
             {
-                "question": r"\frac{d}{dx}(\sin (x))",
-                "choices":[
-                r"\cos x",
-                r"-\cos x",
-                r"\sin x", r"-\sin x"
-                ],
-                "answer": r"\cos x",
-                "hint": "Recall the derivative of sine."
+                'question': '\\frac{d}{dx}(4\\sin x+3)',
+                'choices': ['4\\sin x', '4\\cos x', '-4\\cos x', '4\\tan x'],
+                'answer': '4\\cos x',
+                'hint': 'The derivative of sine is cosine. The constant becomes zero.',
             },
             {
-               "question": r"\frac{d}{dx}(e^x)",
-                "choices":
-                [
-                    r"x e^x", r"e^x",
-                    r"1", r"\ln x"
-                ],
-                "answer": r"e^x",
-                "hint": "This exponential is its own derivative."
+                'question': '\\frac{d}{dx}(5\\cos x-2)',
+                'choices': ['5\\sin x', '5\\cos x', '-5\\sin x', '-5\\cos x'],
+                'answer': '-5\\sin x',
+                'hint': 'The derivative of cosine is negative sine.',
             },
             {
-                "question": r"\frac{d}{dx}(\ln x)",
-                "choices":
-                [
-                    r"x", r"\ln x",
-                    r"\frac{1}{x}", r"e^x"
-                ],
-                "answer": r"\frac{1}{x}",
-                "hint": "Recall the natural logarithm rule."
-            },
-             {
-                "question": r"\frac{d}{dx}(\cos x)",
-                "choices": [r"\sin x", r"-\sin x", r"\cos x", r"-\cos x"],
-                "answer": r"-\sin x",
-                "hint": "The derivative of cosine is negative sine."
+                'question': '\\frac{d}{dx}(2\\tan x+6)',
+                'choices': ['2\\csc^2 x', '2\\sec x', '-2\\sec^2 x', '2\\sec^2 x'],
+                'answer': '2\\sec^2 x',
+                'hint': 'The derivative of tangent is secant squared.',
             },
             {
-                "question": r"\frac{d}{dx}(\tan x)",
-                "choices": [r"\sec^2 x", r"\csc^2 x", r"\sec x", r"-\sec^2 x"],
-                "answer": r"\sec^2 x",
-                "hint": "The derivative of tangent is secant squared."
+                'question': '\\frac{d}{dx}(3\\sin 4x)',
+                'choices': ['3\\cos 4x', '12\\cos 4x', '-12\\cos 4x', '12\\sin 4x'],
+                'answer': '12\\cos 4x',
+                'hint': 'Use the chain rule and multiply by 4.',
             },
             {
-                "question": r"\frac{d}{dx}(2\sin x)",
-                "choices": [r"2\cos x", r"\cos x", r"-2\cos x", r"2\sin x"],
-                "answer": r"2\cos x",
-                "hint": "Keep the constant 2."
+                'question': '\\frac{d}{dx}(2\\cos 5x)',
+                'choices': ['10\\sin 5x', '-2\\sin 5x', '-10\\sin 5x', '10\\cos 5x'],
+                'answer': '-10\\sin 5x',
+                'hint': 'Differentiate cosine, then multiply by 5 and 2.',
             },
             {
-                "question": r"\frac{d}{dx}(3\cos x)",
-                "choices": [r"3\sin x", r"-3\sin x", r"-\sin x", r"3\cos x"],
-                "answer": r"-3\sin x",
-                "hint": "Keep 3 and remember the negative sign."
+                'question': '\\frac{d}{dx}(7\\sin x-3\\cos x)',
+                'choices': ['7\\cos x-3\\sin x', '7\\cos x+3\\sin x', '-7\\cos x+3\\sin x', '7\\sin x+3\\cos x'],
+                'answer': '7\\cos x+3\\sin x',
+                'hint': 'Differentiate both terms separately.',
             },
             {
-                "question": r"\frac{d}{dx}(4\tan x)",
-                "choices": [r"4\sec^2 x", r"4\csc^2 x", r"\sec^2 x", r"-4\sec^2 x"],
-                "answer": r"4\sec^2 x",
-                "hint": "Multiply secant squared by 4."
-            },            
-             {
-                "question": r"\frac{d}{dx}(\sin 2x)",
-                "choices": [r"\cos 2x", r"2\cos 2x", r"-2\cos 2x", r"2\sin 2x"],
-                "answer": r"2\cos 2x",
-                "hint": "Use the chain rule. Multiply by the derivative of 2x."
+                'question': '\\frac{d}{dx}(\\tan 3x)',
+                'choices': ['3\\sec^2 3x', '\\sec^2 3x', '-3\\sec^2 3x', '3\\tan 3x'],
+                'answer': '3\\sec^2 3x',
+                'hint': 'Use the chain rule for the inside function 3x.',
             },
             {
-                "question": r"\frac{d}{dx}(\cos 3x)",
-                "choices": [r"3\sin 3x", r"-3\sin 3x", r"-\sin 3x", r"3\cos 3x"],
-                "answer": r"-3\sin 3x",
-                "hint": "Use the chain rule and remember the negative sign."
+                'question': '\\frac{d}{dx}(6\\cos 2x)',
+                'choices': ['-6\\sin 2x', '12\\sin 2x', '-12\\sin 2x', '12\\cos 2x'],
+                'answer': '-12\\sin 2x',
+                'hint': 'Multiply the derivative of cosine by 6 and 2.',
             },
-             {
-                "question": r"\frac{d}{dx}(5\sin x+2\cos x)",
-                "choices": [
-                r"5\cos x-2\sin x",
-                r"5\cos x+2\sin x",
-                r"5\sin x-2\cos x",
-                r"-5\cos x-2\sin x"
-                ],
-                "answer": r"5\cos x-2\sin x",
-                "hint": "Differentiate each term separately."
-           
-        }
-            
+            {
+                'question': '\\frac{d}{dx}(4\\tan 2x)',
+                'choices': ['8\\sec^2 2x', '4\\sec^2 2x', '-8\\sec^2 2x', '8\\tan 2x'],
+                'answer': '8\\sec^2 2x',
+                'hint': 'Differentiate tangent and multiply by the derivative of 2x.',
+            },
+            {
+                'question': '\\frac{d}{dx}(3\\sin 2x+4\\cos x)',
+                'choices': ['6\\cos 2x+4\\sin x', '6\\cos 2x-4\\sin x', '3\\cos 2x-4\\sin x', '-6\\cos 2x+4\\sin x'],
+                'answer': '6\\cos 2x-4\\sin x',
+                'hint': 'Apply the chain rule to the first term and differentiate the second term.',
+            },
         ]
     }
 }
