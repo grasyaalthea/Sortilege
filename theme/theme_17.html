@@ -1,0 +1,58 @@
+
+<style>
+/* Final typography override: larger Asimovian text for Agent and Realm cards. */
+.stApp .block-container {max-width:1600px!important;width:96%!important}
+.st-key-agent_cards [data-testid="stColumn"],
+.st-key-realm_cards [data-testid="stColumn"] {
+  min-width:0!important;padding:30px 27px 35px!important;
+  min-height:850px!important;
+}
+.st-key-agent_cards [data-testid="stColumn"] p,
+.st-key-agent_cards [data-testid="stColumn"] li,
+.st-key-agent_cards [data-testid="stColumn"] span,
+.st-key-agent_cards [data-testid="stColumn"] [data-testid="stMarkdownContainer"],
+.st-key-realm_cards [data-testid="stColumn"] p,
+.st-key-realm_cards [data-testid="stColumn"] li,
+.st-key-realm_cards [data-testid="stColumn"] span,
+.st-key-realm_cards [data-testid="stColumn"] [data-testid="stMarkdownContainer"] {
+  font-family:'Asimovian','Segoe UI',sans-serif!important;
+  font-size:clamp(25px,2vw,32px)!important;
+  line-height:1.6!important;
+  letter-spacing:.005em!important;
+  color:#fffaf0!important;
+  text-shadow:0 2px 3px #110824!important;
+  overflow-wrap:break-word!important;
+}
+.st-key-agent_cards [data-testid="stColumn"] strong,
+.st-key-realm_cards [data-testid="stColumn"] strong {
+  font-family:'Asimovian','Segoe UI',sans-serif!important;
+  font-size:inherit!important;font-weight:700!important;color:#fff0bf!important;
+}
+.st-key-agent_cards [data-testid="stAlert"] p,
+.st-key-agent_cards [data-testid="stAlert"] span {
+  font-family:'Asimovian','Segoe UI',sans-serif!important;
+  font-size:27px!important;line-height:1.5!important;
+}
+.st-key-agent_cards [data-testid="stColumn"] button,
+.st-key-realm_cards [data-testid="stColumn"] button {
+  min-height:76px!important;
+}
+.st-key-agent_cards [data-testid="stColumn"] button p,
+.st-key-realm_cards [data-testid="stColumn"] button p {
+  font-family:'Asimovian','Segoe UI',sans-serif!important;
+  font-size:27px!important;font-weight:700!important;
+  color:#fff!important;text-align:center!important;
+}
+.st-key-agent_cards [data-testid="stColumn"] h3.dd-ornate-agent {
+  font-size:clamp(36px,3vw,49px)!important;
+}
+.st-key-realm_cards .dd-realm-title-art {height:155px!important}
+.st-key-realm_cards .dd-realm-title-art img {height:145px!important}
+@media(max-width:1050px) {
+ .st-key-agent_cards [data-testid="stColumn"],.st-key-realm_cards [data-testid="stColumn"]{padding:24px 18px 30px!important;min-height:870px!important}
+ .st-key-agent_cards [data-testid="stColumn"] p,.st-key-realm_cards [data-testid="stColumn"] p {font-family:'Asimovian','Segoe UI',sans-serif!important;font-size:25px!important}
+}
+@media(max-width:700px){
+ .st-key-agent_cards [data-testid="stColumn"],.st-key-realm_cards [data-testid="stColumn"]{min-height:auto!important;padding:28px 22px!important}
+}
+</style>

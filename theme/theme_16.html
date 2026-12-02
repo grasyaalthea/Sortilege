@@ -1,0 +1,26 @@
+<style>
+/* Readable agent/realm cards with embedded, genuinely calligraphic realm lettering. */
+.st-key-agent_cards [data-testid="stColumn"],.st-key-realm_cards [data-testid="stColumn"]{min-width:0!important;padding:25px 22px 28px!important}
+.st-key-agent_cards [data-testid="stColumn"]{min-height:790px!important}
+.st-key-realm_cards [data-testid="stColumn"]{min-height:730px!important}
+.dd-realm-title-art{height:125px;display:flex;align-items:center;justify-content:center;width:100%;margin:4px auto 6px}
+.dd-realm-title-art img{width:100%;max-width:100%;height:118px;object-fit:contain;filter:drop-shadow(0 0 8px #caa0ff);}
+.st-key-agent_cards [data-testid="stColumn"] h3.dd-ornate-agent{font-size:clamp(2.1rem,3vw,3rem)!important;min-height:60px!important}
+.st-key-agent_cards [data-testid="stColumn"] p,
+.st-key-agent_cards [data-testid="stColumn"] [data-testid="stMarkdownContainer"] p,
+.st-key-realm_cards [data-testid="stColumn"] p,
+.st-key-realm_cards [data-testid="stColumn"] [data-testid="stMarkdownContainer"] p{
+ font-family:'Nunito','Segoe UI',sans-serif!important;font-size:1.15rem!important;line-height:1.65!important;
+ color:#fff9ef!important;text-align:left!important;letter-spacing:0!important;
+ text-shadow:0 1px 2px #09031d!important;
+}
+.st-key-realm_cards [data-testid="stColumn"] p{text-align:center!important;font-size:1.2rem!important}
+.st-key-agent_cards [data-testid="stAlert"]{background:#32244eea!important;border:1px solid #d2b6f5!important;border-radius:13px!important}
+.st-key-agent_cards [data-testid="stAlert"] p{font-size:1.12rem!important;line-height:1.6!important;color:#fff5e8!important}
+.st-key-agent_cards [data-testid="stColumn"] button,
+.st-key-realm_cards [data-testid="stColumn"] button{font-size:1.18rem!important;font-weight:800!important;min-height:65px!important}
+.st-key-agent_cards [data-testid="stColumn"] button p,
+.st-key-realm_cards [data-testid="stColumn"] button p{font-size:1.18rem!important;text-align:center!important;color:#fff!important}
+@media(max-width:900px){.st-key-agent_cards [data-testid="stColumn"]{min-height:790px!important}.dd-realm-title-art{height:110px}.dd-realm-title-art img{height:105px}}
+@media(max-width:640px){.st-key-agent_cards [data-testid="stColumn"],.st-key-realm_cards [data-testid="stColumn"]{min-height:auto!important;padding:22px 18px 25px!important}.dd-realm-title-art{height:125px}.dd-realm-title-art img{height:120px}}
+</style>

@@ -1,0 +1,223 @@
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Asimovian&family=Goudy+Bookletter+1911&display=swap');
+
+.stApp,
+.stApp button,
+.stApp p,
+.stApp label,
+.stApp span {
+    font-family:'Asimovian','Segoe UI',sans-serif!important;
+}
+
+.stApp h1,
+.stApp h2,
+.stApp h3,
+.stApp h4 {
+    font-family:'Goudy Bookletter 1911',Georgia,serif!important;
+    font-weight:400!important;
+    color:#ffe5ab!important;
+    text-shadow:0 0 14px #f5d6a855;
+}
+
+.stApp {
+    background-image:
+        radial-gradient(circle at 20% 20%,#f9d98e66 0 2px,transparent 3px),
+        radial-gradient(circle at 75% 65%,#caaaff88 0 2px,transparent 3px),
+        radial-gradient(ellipse at 15% 20%,#754b9a77,transparent 55%),
+        radial-gradient(ellipse at 85% 80%,#377f8877,transparent 50%),
+        linear-gradient(135deg,#211536,#3a234f,#18333b)!important;
+        background-size:240px 260px,310px 290px,auto,auto,auto!important;
+}
+
+.st-key-agent_cards [data-testid="stColumn"] {
+    min-height:510px!important;
+    padding:22px!important;
+    border:2px solid #d2b0e3!important;
+    border-radius:25px!important;
+    background:linear-gradient(155deg,#543b70ee,#252344f5)!important;
+    box-shadow:0 0 25px #d5a9fc44,inset 0 0 22px #ffe2a51a!important;
+    transition:transform .2s,box-shadow .2s!important;
+}
+    
+/* AGENT CARD COLORS — Aether (ember/shadow), Lyra (mystic aqua), Kael (solar gold) */
+.st-key-agent_cards [data-testid="stColumn"]:nth-child(1) {
+    border: 2px solid #F4A261 !important;
+    background: linear-gradient(160deg, #5A3445, #291C2A 80%) !important;
+    box-shadow: 0 0 18px #F4A26144, inset 0 0 25px #F4A26122 !important;
+}
+.st-key-agent_cards [data-testid="stColumn"]:nth-child(2) {
+    border: 2px solid #86E5E8 !important;
+    background: linear-gradient(160deg, #28566B, #17253F 80%) !important;
+    box-shadow: 0 0 18px #86E5E844, inset 0 0 25px #86E5E822 !important;
+}
+.st-key-agent_cards [data-testid="stColumn"]:nth-child(3) {
+    border: 2px solid #FFD166 !important;
+    background: linear-gradient(160deg, #704A27, #2D2119 80%) !important;
+    box-shadow: 0 0 18px #FFD16644, inset 0 0 25px #FFD16622 !important;
+}
+.st-key-agent_cards [data-testid="stColumn"]:nth-child(1):hover {
+    border-color: #F4A261 !important;
+    box-shadow: 0 0 25px #F4A26199, 0 0 45px #E76F5144 !important;
+}
+.st-key-agent_cards [data-testid="stColumn"]:nth-child(2):hover {
+    border-color: #86E5E8 !important;
+    box-shadow: 0 0 25px #86E5E899, 0 0 45px #48CAE444 !important;
+}
+.st-key-agent_cards [data-testid="stColumn"]:nth-child(3):hover {
+    border-color: #FFD166 !important;
+    box-shadow: 0 0 25px #FFD16699, 0 0 45px #FCA31144 !important;
+}
+/* Match the select buttons to each agent card */
+.st-key-agent_cards [data-testid="stColumn"]:nth-child(1) .stButton button {
+    background: linear-gradient(135deg, #9B583B, #D17A43) !important;
+    border-color: #F4A261 !important;
+    box-shadow: 0 0 16px #F4A26155 !important;
+}
+.st-key-agent_cards [data-testid="stColumn"]:nth-child(2) .stButton button {
+    background: linear-gradient(135deg, #28718A, #52B8C8) !important;
+    border-color: #86E5E8 !important;
+    box-shadow: 0 0 16px #86E5E855 !important;
+}
+.st-key-agent_cards [data-testid="stColumn"]:nth-child(3) .stButton button {
+    background: linear-gradient(135deg, #A66A2C, #E6A83B) !important;
+    border-color: #FFD166 !important;
+    box-shadow: 0 0 16px #FFD16655 !important;
+}
+
+.st-key-agent_cards [data-testid="stColumn"]:hover,.st-key-realm_cards [data-testid="stColumn"]:hover {transform:translateY(-5px);border-color:#ffe2a1!important;box-shadow:0 0 20px #dfb4ff,0 0 45px #c18bff88!important}
+/* Agent ability description boxes — separated from the power line and color-matched */
+.st-key-agent_cards [data-testid="stColumn"] .stAlert {
+    margin-top: 22px !important;
+    margin-bottom: 8px !important;
+    padding: 12px 14px !important;
+    border-radius: 12px !important;
+    line-height: 1.5 !important;
+    background: rgba(20, 15, 30, .72) !important;
+}
+.st-key-agent_cards [data-testid="stColumn"] .stAlert p {
+    margin: 0 !important;
+    font-size: .92rem !important;
+}
+/* Aether: warm ember */
+.st-key-agent_cards [data-testid="stColumn"]:nth-child(1) .stAlert {
+    border: 1px solid #F4A261 !important;
+    background: linear-gradient(135deg, #482B38, #2B1D2B) !important;
+    box-shadow: 0 0 12px #F4A26122 !important;
+}
+.st-key-agent_cards [data-testid="stColumn"]:nth-child(1) .stAlert p { color: #FFE0C2 !important; }
+/* Lyra: crystal aqua */
+.st-key-agent_cards [data-testid="stColumn"]:nth-child(2) .stAlert {
+    border: 1px solid #86E5E8 !important;
+    background: linear-gradient(135deg, #214A60, #182840) !important;
+    box-shadow: 0 0 12px #86E5E822 !important;
+}
+.st-key-agent_cards [data-testid="stColumn"]:nth-child(2) .stAlert p { color: #D4FFFF !important; }
+/* Kael: solar amber */
+.st-key-agent_cards [data-testid="stColumn"]:nth-child(3) .stAlert {
+    border: 1px solid #FFD166 !important;
+    background: linear-gradient(135deg, #563A22, #2D2119) !important;
+    box-shadow: 0 0 12px #FFD16622 !important;
+}
+.st-key-agent_cards [data-testid="stColumn"]:nth-child(3) .stAlert p { color: #FFF0C3 !important; }
+.dd-avatar-wrap {min-height:255px;display:flex;justify-content:center;align-items:center;background:radial-gradient(circle,rgba(255,255,255,.20),rgba(255,255,255,.07) 38%,transparent 72%);border-radius:22px}
+.dd-avatar {
+    height:250px;
+    max-width:100%;
+    object-fit:contain;
+    /* Clean white glow around each agent illustration */
+    filter:
+        drop-shadow(0 0 4px rgba(255,255,255,.98))
+        drop-shadow(0 0 10px rgba(255,255,255,.92))
+        drop-shadow(0 0 20px rgba(255,255,255,.72)) !important;
+    animation:dd-float 3.5s ease-in-out infinite;
+}
+@keyframes dd-float {50%{transform:translateY(-10px)}}
+.st-key-agent_cards .stButton button {min-height:76px!important;font-size:1.4rem!important;border:2px solid #ffe5a3!important;box-shadow:0 0 17px #e5b8fc77!important}
+.st-key-agent_cards .stButton button:hover,.st-key-battle_answer_grid button:hover {transform:translateY(-3px) scale(1.015);box-shadow:0 0 20px #f3d9a9,0 0 36px #cb99ff!important}
+.st-key-battle_answer_grid button[kind="primary"] {border:3px solid #ffe4a1!important;box-shadow:0 0 19px #f7d998,0 0 35px #be8eff88!important}
+.dd-chosen-agent {display:flex;align-items:center;gap:20px;padding:14px 24px;margin:15px 0;border:2px solid #f4d99e;border-radius:23px;background:linear-gradient(105deg,#45305e,#34505c);box-shadow:0 0 24px #dbadff66}
+.dd-chosen-agent img {width:120px;height:120px;object-fit:contain;filter:drop-shadow(0 0 12px #e3b6ff)}
+.dd-chosen-agent strong {display:block;font-family:'MedievalSharp',Georgia,serif;font-size:2rem;color:#ffe4aa}
+.dd-chosen-agent span {color:#fff5e5;font-size:1.1rem}
+.dd-battle-companion {display:flex;align-items:center;gap:12px;color:#fff2dc;font-size:1.15rem;font-weight:700}
+.dd-battle-companion img {width:90px;height:90px;object-fit:contain;filter:drop-shadow(0 0 12px #ffe0ab)}
+.st-key-battle_problem_card,.st-key-dd_scoreboard_panel {box-shadow:0 0 25px #d8a7ff55!important}
+@media(max-width:700px){.st-key-agent_cards [data-testid="stColumn"]{min-height:430px!important}.dd-avatar{height:195px}.dd-avatar-wrap{min-height:200px}.dd-chosen-agent img{width:85px;height:85px}}
+@media(prefers-reduced-motion:reduce){.dd-avatar{animation:none}}
+
+/* AGENT NAME GLOW + ABILITY ALIGNMENT FIX */
+.st-key-agent_cards .dd-agent-name-art {
+    display:flex!important;
+    justify-content:center!important;
+    align-items:center!important;
+    width:100%!important;
+    margin:12px auto 18px!important;
+}
+.st-key-agent_cards .dd-agent-name-art img {
+    display:block!important;
+    max-width:95%!important;
+    height:auto!important;
+    object-fit:contain!important;
+}
+.st-key-agent_cards [data-testid="stColumn"]:nth-child(1) .dd-agent-name-art img {
+    filter:drop-shadow(0 0 7px #F4A261) drop-shadow(0 0 16px #E76F51) drop-shadow(0 0 25px #F4A26199)!important;
+}
+.st-key-agent_cards [data-testid="stColumn"]:nth-child(2) .dd-agent-name-art img {
+    filter:drop-shadow(0 0 7px #86E5E8) drop-shadow(0 0 16px #48CAE4) drop-shadow(0 0 25px #86E5E899)!important;
+}
+.st-key-agent_cards [data-testid="stColumn"]:nth-child(3) .dd-agent-name-art img {
+    filter:drop-shadow(0 0 7px #FFD166) drop-shadow(0 0 16px #FCA311) drop-shadow(0 0 25px #FFD16699)!important;
+}
+
+/* Keep ability text centered vertically and safely inside its box. */
+.st-key-agent_cards [data-testid="stColumn"] .stAlert {
+    display:flex!important;
+    align-items:center!important;
+    justify-content:flex-start!important;
+    box-sizing:border-box!important;
+    width:100%!important;
+    min-height:60px!important;
+    padding:14px 16px!important;
+    margin-top:20px!important;
+    margin-bottom:10px!important;
+    overflow:hidden!important;
+    border-radius:12px!important;
+}
+/* Remove Streamlit's inner purple panel/highlight, preserving the outer colored card. */
+.st-key-agent_cards .stAlert > div,
+.st-key-agent_cards .stAlert [data-testid="stAlertContent"],
+.st-key-agent_cards .stAlert [data-testid="stMarkdownContainer"] {
+    background:transparent!important;
+    background-color:transparent!important;
+    background-image:none!important;
+    box-shadow:none!important;
+    width:100%!important;
+    min-width:0!important;
+}
+.st-key-agent_cards .stAlert p,
+.st-key-agent_cards .stAlert span {
+    white-space:normal!important;
+    overflow-wrap:anywhere!important;
+    word-break:normal!important;
+    line-height:1.45!important;
+    text-align:left!important;
+    margin:0!important;
+    width:100%!important;
+}
+.st-key-agent_cards [data-testid="stColumn"] p,
+.st-key-agent_cards [data-testid="stColumn"] strong {
+    line-height:1.5!important;
+    overflow-wrap:break-word!important;
+}
+/* Preserve each agent's dark, color-matched ability background. */
+.st-key-agent_cards [data-testid="stColumn"]:nth-child(1) .stAlert {
+    background:linear-gradient(135deg,#482B38,#2B1D2B)!important;
+}
+.st-key-agent_cards [data-testid="stColumn"]:nth-child(2) .stAlert {
+    background:linear-gradient(135deg,#214A60,#182840)!important;
+}
+.st-key-agent_cards [data-testid="stColumn"]:nth-child(3) .stAlert {
+    background:linear-gradient(135deg,#563A22,#2D2119)!important;
+}
+</style>

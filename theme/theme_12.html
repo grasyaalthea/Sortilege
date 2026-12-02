@@ -1,0 +1,50 @@
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Asimovian&family=MedievalSharp&family=Uncial+Antiqua&family=Nunito:wght@500;600;700;800&display=swap');
+/* Agent names and realm names share the same storybook-fantasy font. */
+.dd-chosen-agent strong,
+.st-key-realm_cards [data-testid="stColumn"] h3,
+.st-key-realm_cards [data-testid="stColumn"] h2,
+.st-key-agent_cards [data-testid="stColumn"] h3 {
+  font-family:'MedievalSharp',Georgia,serif!important;
+  font-size:clamp(1.65rem,2.3vw,2.25rem)!important;
+  font-weight:700!important;
+  line-height:1.35!important;
+  color:#ffebc3!important;
+  text-shadow:0 2px 3px #160b33,0 0 14px rgba(255,214,150,.65)!important;
+  letter-spacing:.015em!important;
+}
+.st-key-realm_cards [data-testid="stColumn"] h3 {
+  min-height:94px!important;
+  display:flex;align-items:center;justify-content:center;
+  overflow-wrap:anywhere;
+}
+/* Dramatic fantasy-world display font for main game title and section titles. */
+.stApp h1, .stApp [data-testid="stMarkdownContainer"] h1 {
+  font-family:'Uncial Antiqua','MedievalSharp',Georgia,serif!important;
+  font-size:clamp(2.4rem,4.8vw,4.3rem)!important;
+  line-height:1.25!important;
+  color:#fff1d0!important;
+  letter-spacing:.025em!important;
+  text-shadow:0 3px 5px #130a30,0 0 15px #b59aff,0 0 30px #8e66d6!important;
+}
+.stApp h2, .stApp [data-testid="stMarkdownContainer"] h2 {
+  font-family:'Uncial Antiqua','MedievalSharp',Georgia,serif!important;
+  font-size:clamp(1.8rem,3vw,2.65rem)!important;
+  line-height:1.4!important;
+  color:#fff0d2!important;
+  text-shadow:0 2px 4px #140b31,0 0 14px #a88bff!important;
+}
+.stApp h3:not(.st-key-realm_cards h3) {
+  line-height:1.35!important;
+}
+.stApp p,.stApp button,.stApp label {
+  font-family:'Nunito','Segoe UI',sans-serif!important;
+}
+.st-key-realm_cards [data-testid="stColumn"] p {
+  font-size:1.12rem!important;line-height:1.6!important;color:#fff5ec!important;
+}
+@media(max-width:700px){
+  .st-key-realm_cards [data-testid="stColumn"] h3 {font-size:1.7rem!important;min-height:70px!important}
+}
+</style>

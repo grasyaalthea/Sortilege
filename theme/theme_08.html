@@ -1,0 +1,62 @@
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Nunito:wght@500;600;700;800&display=swap');
+.stApp,[data-testid="stAppViewContainer"] {
+ background-color:#100d36!important;
+ background-image:linear-gradient(180deg,rgba(9,7,43,.54),rgba(13,9,51,.78)),url("ARTWORK_FILE:art_01.jpg")!important;
+ background-size:cover!important;background-position:center center!important;background-attachment:fixed!important;
+}
+.stApp h1,.stApp h2,.stApp h3 {font-family:'Cinzel Decorative',Georgia,serif!important;color:#f9e8ff!important;text-shadow:0 0 17px #a88cff,0 2px 4px #07051b!important}
+.st-key-agent_cards [data-testid="stHorizontalBlock"],
+.st-key-realm_cards [data-testid="stHorizontalBlock"] {align-items:stretch!important;gap:1.5rem!important}
+.st-key-agent_cards [data-testid="stColumn"],
+.st-key-realm_cards [data-testid="stColumn"] {
+ position:relative!important;isolation:isolate!important;
+ min-height:570px!important;overflow:hidden!important;
+ border:3px solid #9f89f2!important;
+ border-radius:145px 145px 30px 30px!important;
+ background:linear-gradient(170deg,#171039f2 0%,#29205df5 52%,#15113ff5 100%)!important;
+ box-shadow:0 0 0 4px #332978,0 0 22px #8f70ff99,inset 0 0 45px #6651d377!important;
+ padding:32px 19px 23px!important;
+ transition:transform .25s ease,box-shadow .25s ease!important;
+}
+.st-key-agent_cards [data-testid="stColumn"]::before,
+.st-key-realm_cards [data-testid="stColumn"]::before {
+ content:"";position:absolute;inset:8px 8px auto;height:64%;
+ border:2px solid #8d85ed;border-radius:140px 140px 35px 35px;
+ background:radial-gradient(ellipse at 50% 48%,#7553d255,transparent 72%);
+ box-shadow:inset 0 0 38px #7964d188,0 0 13px #b19fff77;
+ pointer-events:none;z-index:-1;opacity:1!important;
+}
+.st-key-agent_cards [data-testid="stColumn"]::after,
+.st-key-realm_cards [data-testid="stColumn"]::after {
+ content:"✦";position:absolute;top:18px;left:50%;translate:-50% 0;
+ color:#e9e0ff;font-size:27px;text-shadow:0 0 16px #f8e3ff;
+ animation:dd-portal-shimmer 3s ease-in-out infinite;pointer-events:none;
+}
+.st-key-agent_cards [data-testid="stColumn"]:hover,
+.st-key-realm_cards [data-testid="stColumn"]:hover {
+ transform:translateY(-9px) scale(1.018)!important;
+ border-color:#efe5ff!important;
+ box-shadow:0 0 0 4px #5b4bb8,0 0 34px #a78bfa,0 0 65px #7060f7a8,inset 0 0 42px #a88cff66!important;
+}
+.dd-avatar-wrap {min-height:275px!important;margin-top:25px!important;background:radial-gradient(circle,#ac92f37a,transparent 72%)!important}
+.dd-avatar {height:270px!important;filter:drop-shadow(0 0 20px #b9a6ff)!important}
+.dd-portal-art {height:290px;margin-top:18px;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle,#7968d977,transparent 72%);border-radius:50%}
+.dd-portal-art img {height:265px;width:100%;object-fit:contain;filter:drop-shadow(0 0 22px #aa9aff);animation:dd-portal-float 5s ease-in-out infinite}
+.st-key-agent_cards [data-testid="stColumn"] h3,
+.st-key-realm_cards [data-testid="stColumn"] h3 {font-size:1.3rem!important;text-align:center!important;color:#f7e9ff!important}
+.st-key-agent_cards [data-testid="stColumn"] p,
+.st-key-realm_cards [data-testid="stColumn"] p {font-size:1rem!important;color:#f8efff!important;line-height:1.5!important}
+.st-key-agent_cards button,.st-key-realm_cards button {
+ min-height:66px!important;border:2px solid #c6b2ff!important;
+ border-radius:15px!important;background:linear-gradient(120deg,#5544b2,#8a62d4)!important;
+ color:white!important;font-size:1.1rem!important;font-weight:800!important;
+ box-shadow:0 0 17px #8f75e2a8!important;
+}
+.st-key-agent_cards button:hover,.st-key-realm_cards button:hover {box-shadow:0 0 26px #c9b4ff,0 0 46px #8d70ff!important;background:linear-gradient(120deg,#7662d9,#a881ec)!important}
+@keyframes dd-portal-shimmer {50%{opacity:.45;filter:brightness(1.8)}}
+@keyframes dd-portal-float {50%{transform:translateY(-10px) rotate(3deg)}}
+@media(max-width:850px){.st-key-agent_cards [data-testid="stColumn"],.st-key-realm_cards [data-testid="stColumn"]{min-height:490px!important;border-radius:100px 100px 25px 25px!important}.dd-portal-art{height:200px}.dd-portal-art img{height:190px}.dd-avatar{height:205px!important}.dd-avatar-wrap{min-height:205px!important}}
+@media(prefers-reduced-motion:reduce){.dd-portal-art img,.st-key-agent_cards [data-testid="stColumn"]::after,.st-key-realm_cards [data-testid="stColumn"]::after{animation:none!important}}
+</style>

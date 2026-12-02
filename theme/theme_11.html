@@ -1,0 +1,36 @@
+
+<style>
+.dd-chosen-agent {
+  min-height:220px !important;
+  display:flex !important;
+  align-items:center !important;
+  gap:30px !important;
+  padding:24px 32px !important;
+  margin:20px 0 26px !important;
+  border:2px solid #e9c9ff !important;
+  border-radius:28px !important;
+  background:linear-gradient(115deg,rgba(55,32,91,.97),rgba(38,66,85,.94)) !important;
+  box-shadow:0 0 18px rgba(209,169,255,.6),0 0 42px rgba(147,104,229,.25),inset 0 0 28px rgba(255,227,180,.12) !important;
+}
+.dd-chosen-agent img {
+  width:200px !important;height:200px !important;flex:0 0 200px !important;
+  object-fit:contain !important;
+  filter:drop-shadow(0 0 22px rgba(237,204,255,.95)) !important;
+  animation:dd-featured-agent-float 4s ease-in-out infinite;
+}
+.dd-chosen-agent > div {min-width:0}
+.dd-chosen-agent strong {
+  font-size:clamp(2rem,3vw,2.8rem) !important;
+  line-height:1.2 !important;color:#fff0c8 !important;
+  text-shadow:0 0 14px rgba(255,213,154,.45) !important;
+}
+.dd-chosen-agent span {font-size:1.22rem !important;line-height:1.65 !important;color:#f9f1ff !important}
+@keyframes dd-featured-agent-float {50%{transform:translateY(-7px)}}
+@media(max-width:650px) {
+ .dd-chosen-agent {padding:16px !important;gap:14px !important;min-height:160px !important}
+ .dd-chosen-agent img {width:120px !important;height:140px !important;flex-basis:120px !important}
+ .dd-chosen-agent strong {font-size:1.7rem !important}
+ .dd-chosen-agent span {font-size:1rem !important}
+}
+@media(prefers-reduced-motion:reduce){.dd-chosen-agent img{animation:none!important}}
+</style>

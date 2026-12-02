@@ -1,0 +1,63 @@
+<style>
+/* Agent name artwork: larger, centered, and without a purple halo. */
+.dd-agent-name-art {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: 100% !important;
+    min-height: 150px !important;
+    margin: 2px auto 8px !important;
+    padding: 0 !important;
+    background: transparent !important;
+}
+.dd-agent-name-art img {
+    display: block !important;
+    width: auto !important;
+    max-width: 100% !important;
+    height: 170px !important;
+    max-height: 170px !important;
+    object-fit: contain !important;
+    filter: none !important;
+    box-shadow: none !important;
+}
+/* Remove the purple spotlight behind each character. */
+.st-key-agent_cards .dd-avatar-wrap {
+    min-height: 275px !important;
+    margin: 0 auto 4px !important;
+    background: transparent !important;
+    box-shadow: none !important;
+}
+.st-key-agent_cards .dd-avatar {
+    height: 270px !important;
+    max-width: 100% !important;
+    object-fit: contain !important;
+    /* Soft white glow around each agent portrait. */
+    filter: drop-shadow(0 0 7px rgba(255,255,255,.95))
+            drop-shadow(0 0 16px rgba(255,255,255,.65))
+            drop-shadow(0 5px 9px rgba(0,0,0,.30)) !important;
+}
+/* Keep the description rectangle directly under the Power line. */
+.st-key-agent_cards [data-testid="stAlert"] {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding: 10px 14px !important;
+    background: rgba(20, 15, 30, .72) !important;
+    border-radius: 12px !important;
+}
+.st-key-agent_cards [data-testid="stAlert"] p {
+    margin: 0 !important;
+}
+@media(max-width:700px) {
+    .st-key-agent_cards .dd-avatar-wrap {min-height: 215px !important;}
+    .st-key-agent_cards .dd-avatar {height: 210px !important;}
+    .dd-agent-name-art {min-height: 82px !important;}
+    .dd-agent-name-art img {height: 85px !important;max-height: 85px !important;}
+}
+/* Make only the three agent titles larger. */
+.st-key-agent_cards [data-testid="stColumn"] p strong {
+    font-family: 'Asimovian', 'Segoe UI', sans-serif !important;
+    font-size: 30px !important;
+    line-height: 1.3 !important;
+    color: #fff0bf !important;
+}
+</style>

@@ -1,0 +1,90 @@
+
+
+<style>
+
+.dd-game-notice {
+
+    display: flex; align-items: center; gap: 15px;
+
+    padding: 17px 22px; margin: 10px 0;
+
+    border-radius: 15px; font-family: 'Rajdhani', 'Segoe UI', sans-serif;
+
+    font-size: clamp(1.15rem, 1.8vw, 1.5rem) !important;
+
+    font-weight: 700; line-height: 1.4;
+
+    color: #fff9ee !important;
+
+    background: linear-gradient(115deg,#2b1b47,#392254);
+
+    border: 2px solid #caa36d;
+
+    box-shadow: 0 5px 18px rgba(0,0,0,.25);
+
+}
+
+.dd-game-notice.health {border-left: 6px solid #46d8a0;}
+
+.dd-game-notice.energy {border-left: 6px solid #7dbdff;}
+
+.dd-game-notice .dd-notice-icon {font-size: 1.7rem; flex-shrink: 0;}
+
+/* Streamlit expander title and panel, including its clickable area. */
+
+[data-testid="stExpander"] {
+
+    border: 1px solid #b991d0 !important;
+
+    border-radius: 15px !important;
+
+    background: rgba(31,19,54,.92) !important;
+
+    overflow: hidden;
+
+    margin: 16px 0 !important;
+
+}
+
+[data-testid="stExpander"] summary,
+
+[data-testid="stExpander"] details > summary {
+
+    min-height: 64px !important;
+
+    padding: 14px 20px !important;
+
+    background: linear-gradient(100deg,#42255d,#34204f) !important;
+
+    color: #fff5d9 !important;
+
+    cursor: pointer;
+
+}
+
+[data-testid="stExpander"] summary p,
+
+[data-testid="stExpander"] summary span,
+
+[data-testid="stExpander"] [data-testid="stExpanderToggleIcon"] {
+
+    font-family: 'Rajdhani','Segoe UI',sans-serif !important;
+
+    font-size: clamp(1.15rem,1.7vw,1.45rem) !important;
+
+    font-weight: 700 !important;
+
+    color: #fff5d9 !important;
+
+    opacity: 1 !important;
+
+}
+
+[data-testid="stExpander"] summary:hover {background: #56316f !important;}
+
+[data-testid="stExpander"] [data-testid="stMetricValue"] {font-size: 1.8rem !important;}
+
+[data-testid="stExpander"] [data-testid="stMetricLabel"] {font-size: 1.1rem !important;}
+
+</style>
+

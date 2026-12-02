@@ -1,0 +1,55 @@
+
+<style>
+/* Portrait-style illustrated realm selection, based on the supplied reference. */
+.st-key-realm_cards [data-testid="stHorizontalBlock"] {gap:1.6rem!important;align-items:stretch!important}
+.st-key-realm_cards [data-testid="stColumn"] {
+  min-height:690px!important;
+  border-radius:19px!important;
+  border:2px solid #a69eea!important;
+  padding:16px 22px 25px!important;
+  background:linear-gradient(180deg,#161633 0%,#302051 56%,#171632 100%)!important;
+  box-shadow:0 0 0 3px #221944,0 15px 38px #0b092b99,0 0 25px #8073ec77!important;
+  overflow:hidden!important;position:relative!important;isolation:isolate;
+}
+.st-key-realm_cards [data-testid="stColumn"]:nth-child(1) {background:linear-gradient(180deg,#102d49,#163e59 49%,#151632)!important}
+.st-key-realm_cards [data-testid="stColumn"]:nth-child(2) {background:linear-gradient(180deg,#2a184e,#40215c 52%,#1c163e)!important}
+.st-key-realm_cards [data-testid="stColumn"]:nth-child(3) {background:linear-gradient(180deg,#132f48,#293d60 50%,#201a49)!important}
+.st-key-realm_cards [data-testid="stColumn"]::before {
+  content:""!important;position:absolute!important;inset:0!important;height:100%!important;
+  border:0!important;border-radius:0!important;
+  background:radial-gradient(circle at 50% 27%,#bca4ff55,transparent 45%),radial-gradient(circle at 50% 75%,#bd7fe644,transparent 45%)!important;
+  opacity:1!important;pointer-events:none;z-index:0!important;
+}
+.st-key-realm_cards [data-testid="stColumn"]::after {content:"✧"!important;top:8px!important;font-size:26px!important}
+.st-key-realm_cards [data-testid="stColumn"]:hover {
+  transform:translateY(-9px)!important;border-color:#fff1d5!important;
+  box-shadow:0 0 0 3px #6654b6,0 0 36px #ab9eff,0 0 65px #8a70e999!important;
+}
+.dd-realm-portrait {height:380px;width:100%;margin:26px auto 14px;position:relative;
+ background:radial-gradient(ellipse at center,#a18df788,transparent 67%);
+ display:flex;align-items:center;justify-content:center;overflow:visible}
+.dd-realm-portrait::before {content:"";position:absolute;inset:14% 5% 6%;
+ border:2px solid #c9b8ff77;border-radius:48% 48% 30% 30%;
+ box-shadow:inset 0 0 35px #a8a1ff66,0 0 24px #a8a1ff55}
+.dd-realm-sigil {position:absolute;top:0;width:92%;height:75%;object-fit:contain;opacity:.8;
+ filter:drop-shadow(0 0 25px #a4c9ff);animation:dd-realm-orbit 9s ease-in-out infinite}
+.dd-realm-wizard {position:absolute;bottom:0;width:96%;height:83%;object-fit:contain;
+ filter:drop-shadow(0 0 17px #b6a5ff);animation:dd-realm-bob 5s ease-in-out infinite}
+.dd-realm-spark {position:absolute;width:9px;height:9px;border-radius:50%;background:#fff4d4;box-shadow:0 0 17px 6px #d5b5ff;animation:dd-realm-twinkle 3s ease-in-out infinite}
+.dd-realm-spark.one{left:14%;top:35%}.dd-realm-spark.two{right:12%;top:57%;animation-delay:1.3s}
+.st-key-realm_cards [data-testid="stColumn"] h3 {font-size:1.25rem!important;line-height:1.4!important;min-height:70px;
+ text-align:center!important;color:#fff2df!important;text-shadow:0 0 12px #a7a2ff!important}
+.st-key-realm_cards [data-testid="stColumn"] p {font-size:1.03rem!important;line-height:1.55!important;
+ text-align:center!important;color:#f3edff!important}
+.st-key-realm_cards [data-testid="stColumn"] button {min-height:64px!important;margin-top:12px!important;
+ border-radius:30px!important;background:linear-gradient(90deg,#6251d4,#a875f2)!important;
+ border:2px solid #cbbcff!important;color:white!important;font-size:1.13rem!important;
+ box-shadow:0 0 20px #9985ff88!important}
+.st-key-realm_cards [data-testid="stColumn"] button:hover {box-shadow:0 0 24px #e4d6ff,0 0 45px #a58aff!important}
+@keyframes dd-realm-bob {50%{transform:translateY(-12px)}}
+@keyframes dd-realm-orbit {50%{transform:rotate(7deg) scale(1.05);opacity:1}}
+@keyframes dd-realm-twinkle {50%{opacity:.2;transform:scale(.6)}}
+@media(max-width:900px){.st-key-realm_cards [data-testid="stColumn"]{min-height:600px!important;padding:12px!important}.dd-realm-portrait{height:290px}}
+@media(max-width:650px){.st-key-realm_cards [data-testid="stColumn"]{min-height:590px!important}.dd-realm-portrait{height:310px}}
+@media(prefers-reduced-motion:reduce){.dd-realm-wizard,.dd-realm-sigil,.dd-realm-spark{animation:none!important}}
+</style>

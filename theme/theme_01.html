@@ -1,0 +1,406 @@
+
+<style>
+
+#BACKGROUND
+.stApp, [data-testid="stAppViewContainer"] {
+    background-color: #100b24 !important;
+    background-image:
+        radial-gradient(circle at 13% 18%, rgba(248,211,142,.75) 0 1px, transparent 2px),
+        radial-gradient(circle at 77% 9%, rgba(255,255,255,.8) 0 1px, transparent 2px),
+        radial-gradient(circle at 42% 44%, rgba(201,162,255,.75) 0 1px, transparent 2px),
+        radial-gradient(circle at 87% 67%, rgba(248,211,142,.7) 0 1px, transparent 2px),
+        radial-gradient(circle at 21% 80%, rgba(255,255,255,.7) 0 1px, transparent 2px),
+        radial-gradient(ellipse at 15% 5%, rgba(114,57,164,.48), transparent 52%),
+        radial-gradient(ellipse at 85% 78%, rgba(58,46,129,.46), transparent 53%),
+        linear-gradient(145deg,#110b26 0%,#221239 47%,#0d142b 100%) !important;
+    background-size: 260px 270px, 330px 290px, 380px 360px,
+                     430px 340px, 510px 400px, auto, auto, auto;
+    color: #f9f1ff !important;
+}
+[data-testid="stMainBlockContainer"] {
+    max-width: 1150px;
+    padding-bottom: 5rem !important;
+}
+/* Titles and text */
+h1, h2, h3, [data-testid="stMarkdownContainer"] h1,
+[data-testid="stMarkdownContainer"] h2,
+[data-testid="stMarkdownContainer"] h3 {
+    color: #f8d99a !important;
+    font-family: Georgia, 'Times New Roman', serif !important;
+    text-shadow: 0 2px 18px rgba(221,154,255,.35);
+    letter-spacing: .025em;
+}
+h1 {font-size: clamp(2rem, 4.5vw, 3.5rem) !important;}
+p, label, .stCaption, [data-testid="stMarkdownContainer"],
+[data-testid="stWidgetLabel"], [data-testid="stMetricLabel"],
+
+
+
+[data-testid="stMetricValue"] { color: #f5eafa; }
+
+
+
+#QUESTIONS AND MAIN SELECTION
+[data-testid="stVerticalBlockBorderWrapper"] > div,
+[data-testid="stExpander"] {
+    border-color: rgba(229,184,115,.44) !important;
+    border-radius: 17px !important;
+    background: rgba(34,19,60,.78) !important;
+    box-shadow: 0 8px 24px rgba(6,4,20,.22);
+}
+
+
+
+#REALM AND AGENT
+[data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {
+    background: linear-gradient(165deg,rgba(73,39,104,.36),rgba(25,19,52,.40));
+    border: 1px solid rgba(214,173,120,.26);
+    border-radius: 18px;
+    padding: 16px 14px;
+    min-width: 0;
+    box-shadow: inset 0 1px rgba(255,255,255,.07);
+}
+
+#CARDS AND BUTTONS
+.st-key-agent_cards [data-testid="stHorizontalBlock"],
+.st-key-realm_cards [data-testid="stHorizontalBlock"] {
+    align-items: stretch !important;
+}
+
+.st-key-agent_cards [data-testid="stHorizontalBlock"] > [data-testid="stColumn"],
+.st-key-realm_cards [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {
+    display: flex !important;
+    flex-direction: column !important;
+    align-self: stretch !important;
+}
+
+
+
+.st-key-agent_cards [data-testid="stColumn"] > [data-testid="stVerticalBlock"],
+.st-key-realm_cards [data-testid="stColumn"] > [data-testid="stVerticalBlock"],
+.st-key-agent_cards [data-testid="stColumn"] > div > [data-testid="stVerticalBlock"],
+.st-key-realm_cards [data-testid="stColumn"] > div > [data-testid="stVerticalBlock"] {
+
+    display: flex !important;
+    flex-direction: column !important;
+    flex: 1 1 auto !important;
+    height: 100% !important;
+}
+
+
+.st-key-agent_cards [data-testid="stColumn"] [data-testid="stElementContainer"]:has(.stButton),
+.st-key-realm_cards [data-testid="stColumn"] [data-testid="stElementContainer"]:has(.stButton),
+.st-key-agent_cards [data-testid="stColumn"] [data-testid="stButton"],
+.st-key-realm_cards [data-testid="stColumn"] [data-testid="stButton"] {
+    margin-top: auto !important;
+}
+
+
+#Buttons with visible hover/focus states
+.stButton > button {
+    background: linear-gradient(110deg,#5b2b8a,#8c3fa1) !important;
+    border: 1px solid #d9b677 !important;
+    border-radius: 12px !important;
+    color: #fff8e8 !important;
+    font-weight: 750 !important;
+    min-height: 44px;
+    box-shadow: 0 4px 15px rgba(6,3,24,.3);
+    transition: transform .15s ease, box-shadow .15s ease, filter .15s ease;
+}
+
+.stButton > button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 24px rgba(204,133,249,.35);
+    filter: brightness(1.18);
+}
+
+
+
+.stButton > button:focus-visible,
+[data-testid="stRadio"] label:focus-within {
+    outline: 3px solid #f7d795 !important;
+    outline-offset: 3px;
+}
+
+.stButton > button:disabled {opacity:.52 !important; cursor:not-allowed;}
+.stButton > button[kind="primary"] {
+    background: linear-gradient(110deg,#8b3f94,#bc5a9d) !important;
+}
+
+
+
+#ANSWERS
+[data-testid="stRadio"] {
+    padding: 14px 18px;
+    background: rgba(24,16,47,.75);
+    border: 1px solid rgba(225,184,119,.45);
+    border-radius: 16px;
+}
+
+
+
+[data-testid="stRadio"] label {
+    padding: 7px 10px;
+    border-radius: 10px;
+}
+
+[data-testid="stRadio"] label:hover {background: rgba(182,122,230,.16);}
+
+
+
+/* Math is kept bright and legible. */
+
+
+
+[data-testid="stLatex"] { color:#fff8ee !important; }
+
+
+
+/* Status feedback and progress */
+
+
+
+[data-testid="stAlert"] {
+
+
+
+    border-radius: 14px !important;
+
+
+
+    border: 1px solid rgba(224,181,112,.35);
+
+
+
+}
+
+
+
+/* READABLE FANTASY NOTICES: dark surfaces and bright high-contrast text. */
+
+
+
+[data-testid="stAlert"],
+
+
+
+[data-testid="stAlert"] > div {
+
+
+
+    background: linear-gradient(120deg, #29183f, #37214e) !important;
+
+
+
+    color: #fff5e8 !important;
+
+
+
+}
+
+
+
+[data-testid="stAlert"] {
+
+
+
+    border: 1px solid #cba66d !important;
+
+
+
+    box-shadow: inset 0 0 14px rgba(193,134,229,.12) !important;
+
+
+
+}
+
+
+
+[data-testid="stAlert"] p,
+[data-testid="stAlert"] span,
+[data-testid="stAlert"] div,
+[data-testid="stAlert"] [data-testid="stMarkdownContainer"],
+[data-testid="stAlert"] [data-testid="stMarkdownContainer"] * {
+    color: #fff5e8 !important;
+    opacity: 1 !importan
+    text-shadow: none !important;
+
+
+}
+
+
+
+[data-testid="stAlert"] svg { color: #f4ce83 !important; fill: none; }
+
+
+
+[data-testid="stProgress"] > div > div {background-color:#d5a7f6 !important;}
+
+
+
+hr {border-color:rgba(224,181,112,.35) !important;}
+
+
+
+/* =====================================
+   ENHANCED FLOATING STATUS HUD
+   HIGH VISIBILITY • GLOW • GAME STYLE
+===================================== */
+
+.dd-hud {
+    background: linear-gradient(
+        135deg,
+        #281344 0%,
+        #542776 50%,
+        #321a54 100%
+    ) !important;
+
+    border: 2px solid #f5d27c !important;
+    border-radius: 20px !important;
+
+    box-shadow:
+        0 0 12px rgba(255,215,130,.45),
+        0 0 28px rgba(173,105,255,.40),
+        0 8px 30px rgba(0,0,0,.85) !important;
+
+    padding: 12px !important;
+}
+
+/* Individual status cards */
+.dd-hud-item {
+    background: linear-gradient(
+        145deg,
+        #201331,
+        #35204f
+    ) !important;
+
+    border: 2px solid #d9b66e !important;
+    border-radius: 16px !important;
+
+    box-shadow:
+        0 0 12px rgba(218,170,255,.22),
+        inset 0 0 15px rgba(159,87,210,.20) !important;
+
+    padding: 14px 16px !important;
+
+    transition: all .2s ease-in-out;
+}
+
+/* Hover effect */
+.dd-hud-item:hover {
+    border-color: #ffe7a6 !important;
+
+    box-shadow:
+        0 0 18px rgba(255,221,145,.55),
+        0 0 30px rgba(194,130,255,.35) !important;
+
+    transform: translateY(-2px);
+}
+
+/* Larger, brighter status numbers */
+.dd-hud-number {
+    color: #fff4c4 !important;
+    font-size: 1.8rem !important;
+    font-weight: 900 !important;
+    text-shadow:
+        0 0 8px #ffd978,
+        0 0 18px rgba(255,209,112,.55) !important;
+}
+
+/* Stronger progress track */
+.dd-hud-track {
+    background: #120b20 !important;
+    border: 1px solid #9f80c5 !important;
+    border-radius: 999px !important;
+    overflow: hidden;
+    min-height: 14px !important;
+}
+
+/* Progress bars */
+.dd-hud-track > div {
+    border-radius: 999px !important;
+    box-shadow: 0 0 12px rgba(255,255,255,.30) !important;
+}
+
+/* HUD bottom separator */
+.dd-hud::after {
+    content: "";
+    display: block;
+    height: 3px;
+    margin-top: 10px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #ffe29b,
+        #c68aff,
+        #7bdcff,
+        #ffe29b,
+        transparent
+    );
+
+    box-shadow: 0 0 12px rgba(214,168,255,.65);
+}
+
+/* Mobile optimization */
+@media(max-width:700px) {
+    .dd-hud {
+        padding: 8px !important;
+        border-radius: 14px !important;
+    }
+
+    .dd-hud-item {
+        padding: 10px !important;
+    }
+
+    .dd-hud-number {
+        font-size: 1.4rem !important;
+    }
+}
+
+
+
+/* Hide default menu/footer but preserve Streamlit's functional controls. */
+
+
+
+#MainMenu, footer {visibility:hidden;}
+
+
+
+@media(max-width:700px) {
+
+
+
+    [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {padding:10px 9px;}
+
+
+
+    .dd-hud-item {box-shadow:none;}
+
+
+
+    h1 {font-size:2rem !important;}
+
+
+
+}
+
+
+
+@media(prefers-reduced-motion:reduce) {
+
+
+
+    *,*::before,*::after {animation-duration:.01ms !important;transition-duration:.01ms !important;}
+
+
+
+}
+
+
+
+</style>
+
+
+

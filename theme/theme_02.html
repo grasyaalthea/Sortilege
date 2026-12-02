@@ -1,0 +1,102 @@
+
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Rajdhani:wght@400;500;600;700&display=swap');
+
+html, body, [class*="css"], .stApp, button, input, label, p, span {
+
+    font-family: 'Rajdhani', 'Segoe UI', sans-serif !important;
+
+}
+
+h1, h2, h3, [data-testid="stMarkdownContainer"] h1,
+
+[data-testid="stMarkdownContainer"] h2, [data-testid="stMarkdownContainer"] h3 {
+
+    font-family: 'Cinzel', 'Rajdhani', sans-serif !important;
+
+}
+
+[data-testid="stMainBlockContainer"] {max-width: 1480px !important;}
+
+[data-testid="stMarkdownContainer"] p {font-size: 1.25rem; line-height: 1.5;}
+
+.stButton > button {min-height: 60px !important; font-size: 1.25rem !important;}
+
+/* Answer radio cards: entire row is selectable, with generous space. */
+
+[data-testid="stRadio"] {padding: 24px !important; width: 100%;}
+
+[data-testid="stRadio"] [role="radiogroup"] {gap: 15px !important;}
+
+[data-testid="stRadio"] [role="radiogroup"] > label {
+
+    min-height: 85px !important;
+
+    width: 100% !important;
+
+    padding: 20px 26px !important;
+
+    border: 2px solid #a780cb !important;
+
+    border-radius: 16px !important;
+
+    background: linear-gradient(115deg, #38214f, #241735) !important;
+
+    cursor: pointer !important;
+
+    transition: background .15s, border-color .15s, transform .15s;
+
+}
+
+[data-testid="stRadio"] [role="radiogroup"] > label:hover {
+
+    border-color: #f8d99a !important;
+
+    background: #53306c !important;
+
+    transform: translateY(-2px);
+
+}
+
+[data-testid="stRadio"] [role="radiogroup"] > label:has(input:checked) {
+
+    border: 3px solid #ffe0a0 !important;
+
+    background: linear-gradient(110deg, #654082, #45235f) !important;
+
+    box-shadow: 0 0 22px #b57bd555 !important;
+
+}
+
+[data-testid="stRadio"] [role="radiogroup"] > label p,
+
+[data-testid="stRadio"] [role="radiogroup"] > label span {
+
+    font-size: clamp(1.35rem, 2.3vw, 1.9rem) !important;
+
+    font-weight: 700 !important;
+
+    color: #fff9ec !important;
+
+}
+
+[data-testid="stRadio"] [role="radiogroup"] > label [data-testid="stMarkdownContainer"] {flex: 1;}
+
+[data-testid="stLatex"] {font-size: clamp(1.7rem, 3vw, 2.5rem) !important;}
+
+.dd-hud, .dd-hud * {font-family: 'Rajdhani', 'Segoe UI', sans-serif !important;}
+
+@media(max-width:700px) {
+
+  [data-testid="stRadio"] {padding: 12px !important;}
+
+  [data-testid="stRadio"] [role="radiogroup"] > label {min-height: 70px !important; padding: 14px !important;}
+
+  [data-testid="stMainBlockContainer"] {padding-left: 12px !important; padding-right: 12px !important;}
+
+}
+
+</style>
+
